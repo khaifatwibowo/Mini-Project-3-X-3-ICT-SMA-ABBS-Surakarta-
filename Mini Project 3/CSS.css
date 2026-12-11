@@ -7,12 +7,12 @@
 
 body {
     font-family: Arial;
-    color: #3d434f;
+    color: #53627d;
 }
 
 /* <^> Header <^> */
 header {
-    background-color: #161c2e;
+    background-color: #4e566d;
     color: #ffffff;
     text-align: center;
     padding: 35px 20px;
@@ -79,7 +79,7 @@ h2 {
 
 .card {
     flex: 1;
-    border-left: 5px solid #3ba9ea;
+    border-left: 5px solid #489ed0;
     border-radius: 6px;
     padding: 22px;
     box-shadow: 0 1px 5px rgba(0, 0, 0, 0.12);
@@ -113,7 +113,7 @@ h2 {
 
 /* <^> Footer <^> */
 footer {
-    background-color: #161c2e;
+    background-color: #363a48;
     color: #ffffff;
     text-align: center;
     padding: 20px;
